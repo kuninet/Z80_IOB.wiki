@@ -36,7 +36,20 @@
 - 部品表は[以下](https://github.com/kuninet/Z80_IOB/blob/master/KiCAD/Z80-8251-PPI.ods)にあります。OpenOfficeなどのCalc形式となっています。
   - https://github.com/kuninet/Z80_IOB/blob/master/KiCAD/Z80-8251-PPI.ods
 - 特に特別な部品はありません。ロジックICは74HCタイプを使用してください。
+- パラレルI/O、シリアルI/O、FM音源のI/Oアドレスは以下が推奨です。
+
+|種類|I/Oアドレス|
+|:--|:--|
+|パラレルI/O(8255A)|C0h|
+|シリアルI/O(8251)|00h|
+|FM音源|40h|
+
+  - [SBC8080 SUBルーズキット](https://vintagechips.wordpress.com/2018/06/23/sbc8080-sub%e3%83%ab%e3%83%bc%e3%82%ba%e3%82%ad%e3%83%83%e3%83%88/)と組み合わせて使用する場合は、上記設定だとシリアルI/Oアドレスがバッティングするため注意してください。(SUBルーズキットの8251を外す or アドレスをずらすなど)
 
 ### REV.1基板の注意
 - トランジスタのパターンが狭いためはんだ付けがしずらいかもしれません。
 - パラレルI/O(8255)の入出力用2x7(14ピン)端子が、LSIの仕様上のグループA/Bと一致していません。REV1.1で修正予定です。
+
+## 参考URL
+
+https://kuninet.wordpress.com/2018/10/29/kz80-iob-rev1/
