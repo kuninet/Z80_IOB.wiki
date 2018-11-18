@@ -13,6 +13,8 @@
 ## 回路について
 - 回路図は[こちら](https://github.com/kuninet/Z80_IOB/blob/master/image/Z80-8251-PPI.pdf)です。
 
+![回路図](https://github.com/kuninet/Z80_IOB/blob/master/image/Z80-8251-PPI.jpg)
+
 ### パラレルI/O(8255)について
 - データバス(D0〜D7)、アドレスバス(A0、A1)はSBC8080バスに直結しています。
 - #RD(入力)/#WR(出力)/RESET(リセット)はそれぞれSBC8080バスの#IOR/#IOW/RES端子へ接続しています。
