@@ -13,7 +13,8 @@
 ![組み付け例](img/KZ80-IOB-REV1.1-1.jpg)
 
 ## 回路について
-- 回路図は[こちら](https://github.com/kuninet/Z80_IOB/blob/master/image/Z80-8251-PPI.pdf)です。
+- REV1基板の回路図は[リリース1](https://github.com/kuninet/Z80_IOB/releases/tag/1)のzipファイルをご覧ください。
+- 最近の回路図(試作中)は[こちら](https://github.com/kuninet/Z80_IOB/blob/master/image/Z80-8251-PPI.pdf)です。
 
 ![回路図](https://github.com/kuninet/Z80_IOB/blob/master/image/Z80-8251-PPI.jpg)
 
