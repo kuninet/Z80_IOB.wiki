@@ -71,4 +71,4 @@
 
 ## 参考URL
 
-https://kuninet.wordpress.com/2018/10/29/kz80-iob-rev1/
+https://kuninet.org/2018/10/29/kz80-iob-rev1/
